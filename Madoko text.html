@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<title>Madoko Enterprise (Pty) Ltd</title>
+
+<style>
+
+/* ROOT COLORS */
+
+:root{
+--primary:#c2185b;
+--secondary:#222;
+--accent:#f9a825;
+--light:#f4f4f4;
+--dark:#111;
+}
+
+/* GLOBAL */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+line-height:1.6;
+color:#333;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+height:45px;
+}
+
+nav a{
+margin-left:20px;
+text-decoration:none;
+font-weight:bold;
+color:#333;
+}
+
+nav a:hover{
+color:var(--primary);
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+background:url("https://images.unsplash.com/photo-1503387762-592deb58ef4e") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero-content{
+background:rgba(0,0,0,0.6);
+padding:40px;
+border-radius:6px;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:20px;
+}
+
+.hero button{
+margin-top:20px;
+padding:14px 30px;
+border:none;
+background:var(--primary);
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+/* SECTION */
+
+section{
+padding:80px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:34px;
+margin-bottom:50px;
+}
+
+/* SERVICES */
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:30px;
+}
+
+.service{
+background:var(--light);
+padding:30px;
+border-radius:8px;
+text-align:center;
+transition:0.3s;
+}
+
+.service:hover{
+transform:translateY(-8px);
+}
+
+/* STATS */
+
+.stats{
+background:var(--secondary);
+color:white;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+text-align:center;
+}
+
+.stat{
+font-size:40px;
+font-weight:bold;
+}
+
+.stat-box{
+padding:40px;
+}
+
+/* PROJECTS */
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.project{
+background:white;
+border-radius:6px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.project img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.project h3{
+padding:15px;
+}
+
+/* BEFORE AFTER */
+
+.before-after{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+}
+
+.before-after img{
+width:100%;
+border-radius:6px;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:15px;
+}
+
+.gallery img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:6px;
+}
+
+/* QUOTE */
+
+.quote{
+background:var(--light);
+}
+
+form{
+max-width:600px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,textarea{
+padding:12px;
+border:1px solid #ccc;
+border-radius:4px;
+}
+
+button{
+background:var(--primary);
+color:white;
+padding:14px;
+border:none;
+cursor:pointer;
+}
+
+/* CONTACT */
+
+.contact{
+background:var(--secondary);
+color:white;
+text-align:center;
+}
+
+/* MAP */
+
+.map iframe{
+width:100%;
+height:350px;
+border:0;
+}
+
+/* FOOTER */
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+color:white;
+font-size:26px;
+padding:14px 18px;
+border-radius:50%;
+text-decoration:none;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:32px;
+}
+
+.before-after{
+grid-template-columns:1fr;
+}
+
+nav{
+display:none;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="images/logo.png">
+<h2>Madoko Enterprise</h2>
+</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#projects">Projects</a>
+<a href="#quote">Quote</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+<h1>MBE Building Construction</h1>
+<p>Quality Property Development & Renovations</p>
+<button onclick="location.href='#quote'">Request Quote</button>
+</div>
+
+</section>
+
+<section id="services">
+
+<h2 class="section-title">Our Services</h2>
+
+<div class="services">
+
+<div class="service"><h3>New Property Development</h3></div>
+<div class="service"><h3>Renovations</h3></div>
+<div class="service"><h3>Plumbing</h3></div>
+<div class="service"><h3>Painting</h3></div>
+<div class="service"><h3>Ceiling Solutions</h3></div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stat-box">
+<div class="stat">10+</div>
+<p>Years Experience</p>
+</div>
+
+<div class="stat-box">
+<div class="stat">120+</div>
+<p>Projects Completed</p>
+</div>
+
+<div class="stat-box">
+<div class="stat">98%</div>
+<p>Client Satisfaction</p>
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="section-title">Recent Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+<h3>Modern House Construction</h3>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be">
+<h3>Full Property Renovation</h3>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+<h3>Commercial Building</h3>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Before & After Renovation</h2>
+
+<div class="before-after">
+
+<img src="https://images.unsplash.com/photo-1605276373954-0c4a0dac5b12">
+<img src="https://images.unsplash.com/photo-1581093458791-9d15482442f0">
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Our Work</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1599423300746-b62533397364">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+<img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be">
+<img src="https://images.unsplash.com/photo-1581093458791-9d15482442f0">
+<img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+<img src="https://images.unsplash.com/photo-1605276373954-0c4a0dac5b12">
+
+</div>
+
+</section>
+
+<section id="quote" class="quote">
+
+<h2 class="section-title">Request a Quote</h2>
+
+<form>
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email">
+
+<input type="tel" placeholder="Phone Number">
+
+<textarea rows="5" placeholder="Describe your project"></textarea>
+
+<button type="submit">Submit Request</button>
+
+</form>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<p>Phone: 072 140 9666 / 062 187 7476</p>
+
+<p>Email: madokobus@telkomsa.net</p>
+
+<p>Registration No: 2014/007915/07</p>
+
+<p>NHBRC Reg No: 1-212330441</p>
+
+</section>
+
+<section class="map">
+
+<iframe src="https://maps.google.com/maps?q=Johannesburg&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+
+</section>
+
+<footer>
+
+<p>© 2026 Madoko Enterprise (Pty) Ltd | MBE Building Construction</p>
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/27721409666">💬</a>
+
+</body>
+</html>
